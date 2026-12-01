@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router'
-import { api, errorMessage } from '../api.ts'
-import { TASK_STATUSES, type Task, type TaskStatus } from '../types.ts'
+import { api, errorMessage } from '../api'
+import { TASK_STATUSES, type Task, type TaskStatus } from '../styles/types'
 import './dashboard.css'
 
 const PAGE_SIZE = 10
