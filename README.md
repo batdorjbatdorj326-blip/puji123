@@ -48,7 +48,7 @@ atlas-react/
 | created_at | TIMESTAMP |
 
 **tasks**
-
+cls
 | Багана | Төрөл |
 |---|---|
 | id | INT, AUTO_INCREMENT, PRIMARY KEY |
